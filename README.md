@@ -76,7 +76,7 @@
 
 #### Курсовая
 
-[trace ERP](https://github.com/xtern0o/is-course)
+Ссылка на репозиторий: [trace ERP](https://github.com/xtern0o/is-course)
 
 #### Лабы
 
@@ -93,7 +93,7 @@
 
 1. Intro-Exp (XS)
 2. vtsh (M $\rightarrow$ L) - доп
-3. CoroHTTP (M)
+3. CoroSched + work_stealing (M $\rightarrow$ L)
 
 ### Архитектура программных систем
 
@@ -108,4 +108,5 @@
 1. [Лабораторная работа 1](https://github.com/xtern0o/sii_labs/tree/main/lab1) - `Linear & Logistic Regression`
 2. [Лабораторная работа 2](https://github.com/xtern0o/sii_labs/tree/main/lab2) - `Regularization + KNN`
 3. [Лабораторная работа 3](https://github.com/xtern0o/sii_labs/tree/main/lab3) - `Linear SVM`
+4. [Лабораторная работа 4](https://github.com/xtern0o/sii_labs/tree/main/lab4) - `Decision Tree / Random Forest / Gradient Boosting`
 
