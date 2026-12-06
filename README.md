@@ -88,6 +88,7 @@
 
 1. [Лабораторная работа 1](https://github.com/xtern0o/nosql_lab1/tree/9bd67a0b377cc61809731bb679a20d32ce5efd45)
 2. [Лабораторная работа 2](https://github.com/xtern0o/nosql_lab1)
+3. [Лабораторная работа 3](https://github.com/xtern0o/nosql_lab1)
 
 ### Операционные системы
 
